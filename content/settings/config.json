@@ -121,7 +121,11 @@
     {
       "name": "personnes",
       "route": "/people",
-      "type": "list",
+      "map": {
+        "geometry": "27ad6e2e-a614-4654-9238-38aeb0fafdb8.geometry",
+        "max_zoom": 8,
+        "zoom_to_place": false
+      },
       "table": true,
       "result_card": {
         "title": "name",
@@ -142,15 +146,26 @@
         "default_sort": "name",
         "facets": {
           "include": [
-            "owner_project.name_facet"
+            "owner_project.name_facet",
+            "27ad6e2e-a614-4654-9238-38aeb0fafdb8.names_facet"
           ]
         }
-      }
+      },
+      "facets": [
+        {
+          "name": "27ad6e2e-a614-4654-9238-38aeb0fafdb8.names_facet",
+          "type": "select"
+        }
+      ]
     },
     {
       "name": "compagnies",
       "route": "/organizations",
-      "type": "list",
+      "map": {
+        "geometry": "0d79f11e-0156-4021-87ac-15d6a5f16228.geometry",
+        "max_zoom": 8,
+        "zoom_to_place": false
+      },
       "table": true,
       "result_card": {
         "title": "name",
@@ -171,10 +186,17 @@
         "default_sort": "name",
         "facets": {
           "include": [
-            "owner_project.name_facet"
+            "owner_project.name_facet",
+            "0d79f11e-0156-4021-87ac-15d6a5f16228.names_facet"
           ]
         }
-      }
+      },
+      "facets": [
+        {
+          "name": "0d79f11e-0156-4021-87ac-15d6a5f16228.names_facet",
+          "type": "select"
+        }
+      ]
     }
   ]
 }
