@@ -6,6 +6,24 @@
       "_template": "URL"
     },
     {
+      "label": "Rechercher",
+      "options": [
+        {
+          "label": "Villes",
+          "href": "/fr/search/places/"
+        },
+        {
+          "label": "Personnes",
+          "href": "/fr/search/personnes/"
+        },
+        {
+          "label": "Compagnies",
+          "href": "/fr/search/compagnies/"
+        }
+      ],
+      "_template": "Dropdown"
+    },
+    {
       "label": "Projets",
       "href": "/fr/posts/",
       "_template": "URL"

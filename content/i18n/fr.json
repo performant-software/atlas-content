@@ -144,5 +144,7 @@
   "t_yes": "Oui",
   "t_no": "Non",
   "t_tags": "Mots-clés",
-  "t_copyright": "©{{year}} {{name}}. Tous droits réservés."
+  "t_copyright": "©{{year}} {{name}}. Tous droits réservés.",
+  "t_index_personnes": "Personnes",
+  "t_index_compagnies": "Compagnies"
 }

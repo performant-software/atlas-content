@@ -13,6 +13,14 @@
       "317"
     ]
   },
+  "detail_pages": {
+    "models": {
+      "places": {},
+      "organizations": {},
+      "people": {},
+      "instances": {}
+    }
+  },
   "i18n": {
     "default_locale": "fr",
     "locales": [
@@ -60,7 +68,13 @@
         "zoom_to_place": false
       },
       "result_card": {
-        "title": "name"
+        "title": "name",
+        "tags": [
+          {
+            "name": "owner_project.name",
+            "primary": true
+          }
+        ]
       },
       "timeline": {
         "date_range_facet": "event_range_facet",
@@ -103,6 +117,64 @@
           "type": "list"
         }
       ]
+    },
+    {
+      "name": "personnes",
+      "route": "/people",
+      "type": "list",
+      "table": true,
+      "result_card": {
+        "title": "name",
+        "tags": [
+          {
+            "name": "owner_project.name",
+            "primary": true
+          }
+        ]
+      },
+      "typesense": {
+        "host": "i74olkjcuy69ze2vp-1.a1.typesense.net",
+        "port": 443,
+        "protocol": "https",
+        "api_key": "sME649ndE2n43lvsL24EFOHhtbMZ5SZP",
+        "index_name": "atlas_rehearsal_personnes",
+        "query_by": "name",
+        "default_sort": "name",
+        "facets": {
+          "include": [
+            "owner_project.name_facet"
+          ]
+        }
+      }
+    },
+    {
+      "name": "compagnies",
+      "route": "/organizations",
+      "type": "list",
+      "table": true,
+      "result_card": {
+        "title": "name",
+        "tags": [
+          {
+            "name": "owner_project.name",
+            "primary": true
+          }
+        ]
+      },
+      "typesense": {
+        "host": "i74olkjcuy69ze2vp-1.a1.typesense.net",
+        "port": 443,
+        "protocol": "https",
+        "api_key": "sME649ndE2n43lvsL24EFOHhtbMZ5SZP",
+        "index_name": "atlas_rehearsal_compagnies",
+        "query_by": "name",
+        "default_sort": "name",
+        "facets": {
+          "include": [
+            "owner_project.name_facet"
+          ]
+        }
+      }
     }
   ]
 }
