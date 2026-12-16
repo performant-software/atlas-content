@@ -8,9 +8,10 @@
     }
   },
   "core_data": {
-    "url": "https://fairdata.staging.performant.studio",
+    "url": "https://atlas-rehearsal-copy-37a17d6a2be2.herokuapp.com",
     "project_ids": [
-      "317"
+      "31",
+      "71"
     ]
   },
   "detail_pages": {
@@ -78,42 +79,42 @@
       },
       "timeline": {
         "date_range_facet": "event_range_facet",
-        "event_path": "fc8ff2da-a181-4bc9-8275-7f5acfe7fdcb"
+        "event_path": "a86fb6d4-0582-4a43-ad10-c5e782c8bce0"
       },
       "typesense": {
         "host": "i74olkjcuy69ze2vp-1.a1.typesense.net",
         "port": 443,
         "protocol": "https",
         "api_key": "m4m45p97lYetVETi9ZYpCaOGZLfWcxut",
-        "index_name": "atlas_rehearsal",
+        "index_name": "atlas_rehearsal_31",
         "query_by": "name,names",
         "default_sort": "name",
         "facets": {
           "include": [
             "owner_project.name_facet",
-            "12309ff8-4495-46dc-ac18-c0c3c086bbe4.name_facet",
-            "fc8ff2da-a181-4bc9-8275-7f5acfe7fdcb.start_year_facet",
-            "0d79f11e-0156-4021-87ac-15d6a5f16228.names_facet",
-            "0d79f11e-0156-4021-87ac-15d6a5f16228.cbb33f95-1418-43dc-8923-0a8c52d50b02_facet",
-            "27ad6e2e-a614-4654-9238-38aeb0fafdb8.names_facet"
+            "70f40c26-106c-426f-b12f-f15e21cb5dda.name_facet",
+            "a86fb6d4-0582-4a43-ad10-c5e782c8bce0.start_year_facet",
+            "a72b382e-70e0-4aa8-a797-60f888111d42.names_facet",
+            "a72b382e-70e0-4aa8-a797-60f888111d42.a4776cd4-bb56-4b4c-b4a0-144a17080454_facet",
+            "cf236b04-ff0f-4504-ab96-853ccba8a653.names_facet"
           ]
         }
       },
       "facets": [
         {
-          "name": "12309ff8-4495-46dc-ac18-c0c3c086bbe4.name_facet",
+          "name": "70f40c26-106c-426f-b12f-f15e21cb5dda.name_facet",
           "type": "select"
         },
         {
-          "name": "0d79f11e-0156-4021-87ac-15d6a5f16228.names_facet",
+          "name": "a72b382e-70e0-4aa8-a797-60f888111d42.names_facet",
           "type": "select"
         },
         {
-          "name": "27ad6e2e-a614-4654-9238-38aeb0fafdb8.names_facet",
+          "name": "cf236b04-ff0f-4504-ab96-853ccba8a653.names_facet",
           "type": "select"
         },
         {
-          "name": "0d79f11e-0156-4021-87ac-15d6a5f16228.cbb33f95-1418-43dc-8923-0a8c52d50b02_facet",
+          "name": "a72b382e-70e0-4aa8-a797-60f888111d42.a4776cd4-bb56-4b4c-b4a0-144a17080454_facet",
           "type": "list"
         }
       ]
@@ -137,24 +138,24 @@
         "port": 443,
         "protocol": "https",
         "api_key": "m4m45p97lYetVETi9ZYpCaOGZLfWcxut",
-        "index_name": "atlas_rehearsal_personnes",
+        "index_name": "atlas_rehearsal_31_personnes",
         "query_by": "name",
         "default_sort": "name",
         "facets": {
           "include": [
-            "27ad6e2e-a614-4654-9238-38aeb0fafdb8.names_facet",
-            "c6272007-2f2b-47dc-b459-6b050520acdb_facet",
+            "cf236b04-ff0f-4504-ab96-853ccba8a653.names_facet",
+            "079577d2-bb8a-480f-8606-9f710fe604a4_facet",
             "owner_project.name_facet"
           ]
         }
       },
       "facets": [
         {
-          "name": "27ad6e2e-a614-4654-9238-38aeb0fafdb8.names_facet",
+          "name": "cf236b04-ff0f-4504-ab96-853ccba8a653.names_facet",
           "type": "select"
         },
         {
-          "name": "c6272007-2f2b-47dc-b459-6b050520acdb_facet",
+          "name": "079577d2-bb8a-480f-8606-9f710fe604a4_facet",
           "type": "list"
         }
       ]
@@ -163,7 +164,7 @@
       "name": "compagnies",
       "route": "/organizations",
       "map": {
-        "geometry": "0d79f11e-0156-4021-87ac-15d6a5f16228.geometry",
+        "geometry": "a72b382e-70e0-4aa8-a797-60f888111d42.geometry",
         "max_zoom": 8,
         "zoom_to_place": false
       },
@@ -182,24 +183,24 @@
         "port": 443,
         "protocol": "https",
         "api_key": "m4m45p97lYetVETi9ZYpCaOGZLfWcxut",
-        "index_name": "atlas_rehearsal_compagnies",
+        "index_name": "atlas_rehearsal_31_compagnies",
         "query_by": "name",
         "default_sort": "name",
         "facets": {
           "include": [
-            "0d79f11e-0156-4021-87ac-15d6a5f16228.names_facet",
-            "cbb33f95-1418-43dc-8923-0a8c52d50b02_facet",
+            "a72b382e-70e0-4aa8-a797-60f888111d42.names_facet",
+            "a4776cd4-bb56-4b4c-b4a0-144a17080454_facet",
             "owner_project.name_facet"
           ]
         }
       },
       "facets": [
         {
-          "name": "0d79f11e-0156-4021-87ac-15d6a5f16228.names_facet",
+          "name": "a72b382e-70e0-4aa8-a797-60f888111d42.names_facet",
           "type": "select"
         },
         {
-          "name": "cbb33f95-1418-43dc-8923-0a8c52d50b02_facet",
+          "name": "a4776cd4-bb56-4b4c-b4a0-144a17080454_facet",
           "type": "list"
         }
       ]
