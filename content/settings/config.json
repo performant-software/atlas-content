@@ -86,8 +86,8 @@
         "host": "2km5psj6h9antqeip-1.a1.typesense.net",
         "port": 443,
         "protocol": "https",
-        "api_key": "8o051kUN1HK5FEGV4K6LZy8Zal3wyiAj",
-        "index_name": "atlas",
+        "api_key": "REPLACE_WITH_SEARCH_KEY",
+        "index_name": "atlas_places",
         "query_by": "name,names",
         "default_sort": "name",
         "facets": {
