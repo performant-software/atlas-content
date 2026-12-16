@@ -8,7 +8,7 @@
     }
   },
   "core_data": {
-    "url": "https://atlas-rehearsal-copy-37a17d6a2be2.herokuapp.com",
+    "url": "https://uqam.coredata.cloud",
     "project_ids": [
       "73",
       "31",
@@ -83,11 +83,11 @@
         "event_path": "a86fb6d4-0582-4a43-ad10-c5e782c8bce0"
       },
       "typesense": {
-        "host": "i74olkjcuy69ze2vp-1.a1.typesense.net",
+        "host": "2km5psj6h9antqeip-1.a1.typesense.net",
         "port": 443,
         "protocol": "https",
-        "api_key": "m4m45p97lYetVETi9ZYpCaOGZLfWcxut",
-        "index_name": "atlas_rehearsal_31",
+        "api_key": "8o051kUN1HK5FEGV4K6LZy8Zal3wyiAj",
+        "index_name": "atlas",
         "query_by": "name,names",
         "default_sort": "name",
         "facets": {
@@ -135,11 +135,11 @@
         ]
       },
       "typesense": {
-        "host": "i74olkjcuy69ze2vp-1.a1.typesense.net",
+        "host": "2km5psj6h9antqeip-1.a1.typesense.net",
         "port": 443,
         "protocol": "https",
-        "api_key": "m4m45p97lYetVETi9ZYpCaOGZLfWcxut",
-        "index_name": "atlas_rehearsal_31_personnes",
+        "api_key": "REPLACE_WITH_SEARCH_KEY",
+        "index_name": "atlas_personnes",
         "query_by": "name",
         "default_sort": "name",
         "facets": {
@@ -180,11 +180,11 @@
         ]
       },
       "typesense": {
-        "host": "i74olkjcuy69ze2vp-1.a1.typesense.net",
+        "host": "2km5psj6h9antqeip-1.a1.typesense.net",
         "port": 443,
         "protocol": "https",
-        "api_key": "m4m45p97lYetVETi9ZYpCaOGZLfWcxut",
-        "index_name": "atlas_rehearsal_31_compagnies",
+        "api_key": "REPLACE_WITH_SEARCH_KEY",
+        "index_name": "atlas_compagnies",
         "query_by": "name",
         "default_sort": "name",
         "facets": {
