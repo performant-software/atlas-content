@@ -206,5 +206,67 @@
         }
       ]
     }
-  ]
+  ],
+  "result_filtering": {
+    "places": {
+      "exclude": [
+        "334a2606-03c8-4b2d-a8fc-adcef25803b2",
+        "eacd6dcd-07f7-4d4b-bb64-0bf4596fb1ca",
+        "84d5895b-8fa1-4c18-bc02-2f7b8f5f9cdd",
+        "2bc6637d-1789-4942-b0cf-1e7ed878ef26",
+        "f2836266-3bd4-49dc-9fc5-9f9418750c02",
+        "9ad8879e-bc0a-46f2-a82c-4d3b7e91f82d"
+      ]
+    },
+    "organizations": {
+      "exclude": [
+        "334a2606-03c8-4b2d-a8fc-adcef25803b2",
+        "eacd6dcd-07f7-4d4b-bb64-0bf4596fb1ca",
+        "84d5895b-8fa1-4c18-bc02-2f7b8f5f9cdd",
+        "2bc6637d-1789-4942-b0cf-1e7ed878ef26",
+        "f2836266-3bd4-49dc-9fc5-9f9418750c02",
+        "9ad8879e-bc0a-46f2-a82c-4d3b7e91f82d"
+      ]
+    },
+    "people": {
+      "exclude": [
+        "334a2606-03c8-4b2d-a8fc-adcef25803b2",
+        "eacd6dcd-07f7-4d4b-bb64-0bf4596fb1ca",
+        "84d5895b-8fa1-4c18-bc02-2f7b8f5f9cdd",
+        "2bc6637d-1789-4942-b0cf-1e7ed878ef26",
+        "f2836266-3bd4-49dc-9fc5-9f9418750c02",
+        "9ad8879e-bc0a-46f2-a82c-4d3b7e91f82d"
+      ]
+    },
+    "instances": {
+      "exclude": [
+        "334a2606-03c8-4b2d-a8fc-adcef25803b2",
+        "eacd6dcd-07f7-4d4b-bb64-0bf4596fb1ca",
+        "84d5895b-8fa1-4c18-bc02-2f7b8f5f9cdd",
+        "2bc6637d-1789-4942-b0cf-1e7ed878ef26",
+        "f2836266-3bd4-49dc-9fc5-9f9418750c02",
+        "9ad8879e-bc0a-46f2-a82c-4d3b7e91f82d"
+      ]
+    },
+    "items": {
+      "exclude": [
+        "334a2606-03c8-4b2d-a8fc-adcef25803b2",
+        "eacd6dcd-07f7-4d4b-bb64-0bf4596fb1ca",
+        "84d5895b-8fa1-4c18-bc02-2f7b8f5f9cdd",
+        "2bc6637d-1789-4942-b0cf-1e7ed878ef26",
+        "f2836266-3bd4-49dc-9fc5-9f9418750c02",
+        "9ad8879e-bc0a-46f2-a82c-4d3b7e91f82d"
+      ]
+    },
+    "works": {
+      "exclude": [
+        "334a2606-03c8-4b2d-a8fc-adcef25803b2",
+        "eacd6dcd-07f7-4d4b-bb64-0bf4596fb1ca",
+        "84d5895b-8fa1-4c18-bc02-2f7b8f5f9cdd",
+        "2bc6637d-1789-4942-b0cf-1e7ed878ef26",
+        "f2836266-3bd4-49dc-9fc5-9f9418750c02",
+        "9ad8879e-bc0a-46f2-a82c-4d3b7e91f82d"
+      ]
+    }
+  }
 }
